@@ -1,0 +1,109 @@
+<html>
+<head>
+<title> Feedback</title>
+</title>
+<style>
+body {
+            background-image: url('bg.png');
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: 1000px;
+            padding: 30px;
+            margin: auto;
+            background-color: white;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            margin-top: 100px;
+        }
+        h1 {
+            color: maroon;
+            font-size: 35px;
+        }
+        h2 {
+            color: brown;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        label {
+            font-size: 20px;
+            color: maroon;
+        }
+        select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 2px solid #5A2D2C;
+            font-size: 18px;
+        }
+        button {
+            background-color: #5A2D2C;
+            color: white;
+            font-size: 20px;
+            padding: 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            border: none;
+            margin-top: 5px;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #7A3B33;
+        }
+        .footer {
+            background-color: #5A2D2C;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 30px;
+            font-size: 18px;
+        }
+        .footer a {
+            color: white;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            color: #F1C40F;
+        }
+</style>
+<body>
+ <div class="container">
+        <h1>Thank You for Visiting TheCourseQuest!</h1>
+        <h2>We'd love to hear your thoughts!</h2>
+        <p class="thank-you-message">Your feedback helps us improve and provide the best course recommendations for future users.</p>
+
+        <form>
+            <label>How would you rate your experience?</label>
+            <select name="rating">
+                <option value="Excellent">Excellent</option>
+                <option value="Good">Good</option>
+                <option value="Average">Average</option>
+                <option value="Poor">Poor</option>
+            </select>
+
+            <label for="comments">Any suggestions or comments?</label>
+            <textarea id="comments" name="comments" rows="4" placeholder="Your feedback..." required></textarea>
+
+        </form>
+            <button onclick=window.location.href='LAST-ThankyouPage.html';>Submit Feedback</button>
+
+
+        <div id="thank-you-msg" style="display: none;">
+            <h3>Thank you for your feedback!</h3>
+            <p>We appreciate your time and suggestions.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; <span id="year"></span> TheCourseQuest. All Rights Reserved.</p>
+        <p>Connect with us: <a href="mailto:support@thecoursequest.com">Email</a> | <a href="https://www.linkedin.com">LinkedIn</a> | <a href="https://www.twitter.com">Twitter</a></p>
+    </div>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

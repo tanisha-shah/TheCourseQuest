@@ -1,0 +1,145 @@
+<html>
+<head>
+<title> Study Courses </title>
+<script>
+window.alert("You have been registered successfully.");
+</script>
+<style>
+body {
+      background-image:url("bg.png");
+}
+.display{
+      height:40px;
+     width:1600px;
+     padding-top: 1px;
+     padding-bottom:50px;
+     margin-top:0px;
+     margin-bottom:10px;
+     margin-left:0px;
+     margin-right:610px;
+     border-style:none;
+     border-width:0px;
+     border-top-left-radius:10px;
+     border-top-right-radius:10px;
+     border-bottom-left-radius:10px;
+     border-bottom-right-radius:10px;
+     box-sizing:10px;
+     background-image:url("bg.png");
+}
+h3 {
+     font-family: Times New Roman;
+     font-size: 23px;
+     text-align: center;
+     color: maroon;
+}
+.container{
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+      gap:20px;
+     padding:20px;
+}
+.card{
+      background-image:#f0e7db;
+      border-color: Maroon;
+      border-style:solid;
+      border-width:4px;
+     border-top-left-radius:10px;
+     border-top-right-radius:10px;
+     border-bottom-left-radius:10px;
+     border-bottom-right-radius:10px;
+     box-sizing:10px;
+     text-align:center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.2); 
+}
+.card img {
+       width:100%;
+       height:300px;
+       object-fit: cover;
+}
+.card h3{
+      font-size:20px;
+      color:Maroon;
+}
+.card p{
+      font-size:18px;
+      color:Maroon;
+}
+.button {
+    background-color:RosyBrown;
+    border:solid;
+    border-color:DarkRed;
+    padding: 15px;
+    text-align:center;
+    border-radius:10px;
+    display:inline-block;
+    font-size:20px;
+    margin-left:725px;
+    cursor:pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.button:hover {
+    background-color:#B47B7B;
+    transform: scale(1.05); 
+}
+</style>
+</head>
+<body>
+<div class="display"> <h3>Explore these exciting minor elective courses that cover a wide range of fascinating topics in Computer Science and Engineering! Based on your unique interests and academic goals, we will recommend the best course from these tailored just for you. 
+
+</h3>
+</div>
+<div class="container">
+    <div class="card">
+            <img src="dsa.png" alt="DSA">
+            <h3> Data Structures and Algorithms (DSA) </h3>
+            <p> This course offers a deep dive into essential data structures and algorithmic techniques. You'll learn how to analyze and optimize algorithms, an   invaluable skill for solving complex computational problems efficiently.
+    </div>
+<div class="card">
+            <img src="ai.jpg" alt="Artificial Intelligence">
+            <h3> Artificial Intelligence (AI)</h3>
+            <p> Artificial Intelligence (AI) explores the development of intelligent machines capable of performing tasks that typically require human intelligence. It covers areas like problem-solving, reasoning, and decision-making. The course delves into algorithms, neural networks, and robotics. A solid foundation in AI is key for modern advancements in technology.
+    </div>
+<div class="card">
+            <img src="ml.jpg" alt="ML">
+            <h3> Machine Learning (ML)</h3>
+            <p> Machine Learning (ML) is a subset of AI focused on building systems that can learn from data and improve over time. It involves algorithms that allow computers to identify patterns and make predictions. Topics include supervised and unsupervised learning, regression, classification, and clustering techniques. It's highly applicable in fields like data science and predictive analytics.
+    </div>
+<div class="card">
+            <img src="os.jpg" alt="OS">
+            <h3> Operating System (OS) </h3>
+            <p> An Operating System (OS) is software that manages hardware and software resources on a computer. It acts as an intermediary between the user and the computer hardware, handling processes, memory management, and file systems. The course covers concepts like multitasking, synchronization, and OS architecture. Understanding OS is essential for efficient system design and performance optimization.
+    </div>
+<div class="card">
+            <img src="bt.jpg" alt="BlockChain Technology">
+            <h3> Blockchain Technology </h3>
+            <p> Blockchain Technology is a decentralized and distributed ledger system that ensures secure, transparent transactions without the need for intermediaries. It underpins cryptocurrencies like Bitcoin and has applications in finance, supply chain, and more. This course covers cryptographic principles, consensus algorithms, and smart contracts. Blockchain is a revolutionizing technology for various industries.
+    </div>
+<div class="card">
+            <img src="iot.jpeg" alt="IOT">
+            <h3> Internet of Things(IOT) </h3>
+            <p> The Internet of Things (IoT) connects everyday devices to the internet, enabling them to collect and exchange data. IoT systems are used in smart homes, healthcare, agriculture, and more. This course explores the architecture, sensors, communication protocols, and cloud computing aspects of IoT. Understanding IoT is crucial for building modern connected systems.
+    </div>
+<div class="card">
+            <img src="dbms.jpg" alt="DBMS">
+            <h3>Database Management System (DBMS)</h3>
+            <p> A Database Management System (DBMS) is software that manages data storage, retrieval, and organization. It ensures data integrity, security, and efficient querying. The course covers relational databases, SQL, normalization, and indexing. DBMS is critical for handling large volumes of data in applications ranging from e-commerce to social media.
+    </div>
+<div class="card">
+            <img src="qc.jpg" alt="Quantum Computing">
+            <h3> Quantum Computing </h3>
+            <p> Quantum Computing leverages quantum mechanics principles to solve complex problems that classical computers cannot. It uses qubits to perform operations in parallel, enabling breakthroughs in cryptography, optimization, and simulation. This course explores quantum algorithms, quantum gates, and quantum programming languages. Quantum computing is the future of computational power.
+    </div>
+<div class="card">
+            <img src="nlp.png" alt="NLP">
+            <h3> Natural Language Processing </h3>
+            <p> Natural Language Processing (NLP) is a field of AI that focuses on the interaction between computers and human language. It involves tasks like speech recognition, language translation, and sentiment analysis. The course covers linguistic models, machine learning for NLP, and text analysis techniques. NLP is crucial for developing chatbots, virtual assistants, and language translation systems.
+    </div>
+
+ </div>
+<button class="button" onclick=window.location.href="FIFTH-RecommendationPage.html";>Proceed</button>
+</body>
+</html>

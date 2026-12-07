@@ -1,0 +1,103 @@
+<html>
+<head>
+<title> Registration Form </title>
+<style>
+div {
+     height:450px;
+     width:600px;
+     padding:40px;
+     margin-top:155px;
+     margin-bottom:10px;
+     margin-left:475px;
+     margin-right:400px;
+     border-color:Maroon;
+     border-style:solid;
+     border-width:5px;
+     border-top-left-radius:0px;
+     border-top-right-radius:0px;
+     border-bottom-left-radius:0px;
+     border-bottom-right-radius:0px;
+     box-sizing:10px;
+     background:   #f0e7db;
+}
+h1 {
+      color:  #800000;
+}
+.button {
+    background-color:#800000;
+    color: #f0e7db;
+    border-color:  #f0e7db;
+    padding: 7px;
+    text-align:center;
+    display:inline-block;
+    font-size:20px;
+    margin-left:700px;
+    cursor:pointer;
+    margin-left:0px;
+}
+</style>
+</head>
+<body>
+<div>
+<h1><legend>Registration Form</legend></h1>
+<form>
+<h3>First Name: <input type="text" name="fname"></h3>
+<h3>Last Name: <input type="text" name="lname"></h3>
+<h3>Email: <input type="email" name="email"></h3>	
+<h3> Password: <input type="password" name="password"></h3>
+<h3> Confirm Password: <input type="password" name="cpassword"></h3>
+<h3> Agree to the Terms and Conditions: <input type="checkbox" name="t&c"></h3>
+</form>
+<br>
+<button class="button" onclick="return validateForm()">Submit</button>
+<button class="button" onclick=window.location.href="project.html";>Cancel</button>
+</div>
+<script>
+function validateForm() {
+       const fname = document.forms[0]["fname"].value;
+       const lname = document.forms[0]["lname"].value;
+       const email = document.forms[0]["email"].value;
+       const password = document.forms[0]["password"].value;
+       const cpassword = document.forms[0]["cpassword"].value;
+       const terms = document.forms[0]["t&c"].checked;
+
+const fnamePattern = /^[A-Za-z]+$/;
+if (fname == "") {
+      window.alert("First Name is required.");
+      return false; 
+}else if (!fname.match(fnamePattern)) {
+      window.alert("First name must only contain alphabets.");
+      return false;
+}
+const lnamePattern = /^[A-Za-z]+$/;
+if (lname == "") {
+      window.alert("Last Name is required.");
+      return false; 
+}else if (!lname.match(lnamePattern)) {
+      window.alert("Last name must only contain alphabets.");
+      return false;
+}
+if (email == ""){
+     window.alert("Please enter your email address.");
+      return false;
+       }
+if (password == ""){
+    window.alert("Password is required.");
+}
+else if (password.length < 8) {
+     window.alert("Password should be atleast 8 characters.");
+     return false;
+}
+if (password !== cpassword) {
+     window.alert("Passwords do not match.");
+     return false;
+}
+if (!terms) {
+    window.alert("You must agree to the terms and conditions.");
+     return true;
+}
+onclick=window.location.href="FOURTH-CoursesPage.html";
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<html>
+<head>
+<title> Course Recommendation! </title>
+<style>
+div {
+     height:500px;
+     width:1000px;
+     padding:20px;
+     margin-top:110px;
+     margin-bottom:10px;
+     margin-left:285px;
+     margin-right:600px;
+     border-color:Maroon;
+     border-style:none;
+     border-width:5px;
+     border-top-left-radius:10px;
+     border-top-right-radius:10px;
+     border-bottom-left-radius:10px;
+     border-bottom-right-radius:10px;
+     box-sizing:10px;
+     background:white;
+}
+h1{
+     text-align:center;
+     color: Maroon;
+     font-size:30px;
+     margin-top:0px;
+}
+h3{
+     color:Maroon;
+     font-size:25px;
+}
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+}
+label{
+    font-size:25px;
+}
+.button{
+    background-color: #5A2D2C;
+    border:none;
+    padding: 15px;
+    text-align:center;
+    border-radius:10px;
+    font-size:20px;
+    cursor:pointer;
+    margin-top:0px;
+    color:white;
+    width:100%;
+}
+.b1 {
+      background-color: #5A2D2C;
+    border:none;
+    padding: 15px;
+    text-align:center;
+    border-radius:10px;
+    font-size:20px;
+    cursor:pointer;
+    margin-left:690px;
+    color:white;
+}
+p{
+       color:Maroon;
+       text-align:center;
+       font-size: 25px;
+}
+</style>
+</head>
+
+<body style="background-image:url('bg.png')">
+<div>
+<h1>Get the Best of CSE Electives! <br>Help Us Understand Your Interests, and We’ll Do the Rest!</h1>
+<hr>
+<form id="course">
+<label for="interest"> Which of the following areas do you find the most interesting? </label>
+<select id="interest" name="interest">
+<option value="Algorithms"> Algorithms and Problem Solving</option>
+<option value="AI">AI and Automation</option>
+<option value="Software Systems"> Software Systems</option>
+<option value="Emerging Technologies"> Emerging Technologies</option>
+<option value="NLP"> Natural Language and Human-computer interaction</option>
+</select>
+<br><br>
+<label for="skills">Which type of skills would you like to focus on during your electives? </label>
+<select id="skills" name="skills">
+<option value="Problem Solving"> Problem Solving</option>
+<option value="Smart Systems">Smart Systems</option>
+<option value="Real-world Applications"> Real-World Applications</option>
+</select>
+<br><br>
+<label for="difficulty"> What level of difficulty are you comfortable with for elective courses? </label>
+<select id="difficulty" name="difficulty">
+<option value="Beginner"> Beginner</option>
+<option value="Intermediate">Intermediate</option>
+<option value="Advanced"> Advanced</option>
+</select>
+
+</form>
+<br>
+<button class="button" onclick="return getRecommendations()">Get Course Recommendations!</button>
+</div>
+<h1> Recommended Courses </h1>
+<p id="course1"></p>
+<p id="course2"></p>
+<p id="course3"></p>
+
+<button class="b1" onclick=window.location.href='SIXTH-FeedbackPage.html';>Tell us what you think!</button>
+
+<script>
+function getRecommendations() {
+    
+    const interest = document.getElementById("interest").value;
+    const skills = document.getElementById("skills").value;
+    const difficulty = document.getElementById("difficulty").value;
+
+
+    const courses = {
+        "Algorithms": ["Data Structures and Algorithms", "Operating System"],
+        "AI": ["Artificial Intelligence", "Machine Learning"],
+        "Software Systems": ["Operating System", "Database Management System"],
+        "Emerging Technologies": ["Blockchain Technology", "Internet of Things"],
+        "NLP": ["Natural Language Processing", "Machine Learning"]
+    };
+
+
+    const skillCourses = {
+        "Problem Solving": ["Data Structures and Algorithms", "Operating System"],
+        "Smart Systems": ["Artificial Intelligence", "Machine Learning"],
+        "Real-world Applications": ["Database Management System", "Blockchain Technology"]
+    };
+
+
+    const difficultyCourses = {
+        Beginner: ["Data Structures and Algorithms", "Database Management System"],
+        Intermediate: ["Operating System", "Artificial Intelligence"],
+        Advanced: ["Machine Learning", "Quantum Computing"]
+    };
+
+
+    let recommendedCourses = [
+        ...new Set([
+            ...courses[interest],
+            ...skillCourses[skills],
+            ...difficultyCourses[difficulty]
+        ])
+    ];
+
+
+    recommendedCourses = recommendedCourses.slice(0, 3);
+
+
+    document.getElementById('course1').textContent = `1.  ${recommendedCourses[0]}`;
+    document.getElementById('course2').textContent = `2.  ${recommendedCourses[1]}`;
+    document.getElementById('course3').textContent = `3.  ${recommendedCourses[2]}`;
+
+}
+</script>
+</body>
+</html>

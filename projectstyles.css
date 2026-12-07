@@ -1,0 +1,127 @@
+h1 {
+     color:Maroon;
+     font-size: 45px;
+     text-align:center;
+     margin:10px;
+     cursor:pointer;
+}
+h1:hover{
+      color:Crimson;
+      text-decoration:underline;
+    transition: transform 0.3s ease;
+}
+h1:hover {
+    transform: scale(1.1); 
+}
+h2 {
+     color:Brown;
+     font-size:30px;
+     text-align:center;
+     font-family:times new roman;
+    opacity: 0;
+    animation: fadeInText 2s 0.5s forwards;
+}
+@keyframes fadeInText {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+h3{
+     color:Brown;
+     font-size:30px;
+     text-align:center;
+     margin:0px;
+     padding:0px;
+}
+h4{
+     font-size:20;
+}
+body {
+    background-color:Linen;
+    background-image:url("bg.png")
+}
+.logo {
+        width:200px;
+        height:200px;
+        display:block;
+        margin-left:auto;
+        margin-right:auto;
+}
+div {
+     height:550px;
+     width:1200px;
+     padding:50px;
+     margin-top:50px;
+     margin-bottom:10px;
+     margin-left:147px;
+     margin-right:600px;
+     border-color:Maroon;
+     border-style:solid;
+     border-width:5px;
+     border-top-left-radius:10px;
+     border-top-right-radius:10px;
+     border-bottom-left-radius:10px;
+     border-bottom-right-radius:10px;
+     box-sizing:10px;
+     background-image:url("bg.png");
+}
+.button {
+    background-color:RosyBrown;
+    border:solid;
+    border-color:DarkRed;
+    padding: 20px;
+    text-align:center;
+    border-radius:10px;
+    display:inline-block;
+    font-size:20px;
+    margin-left:700px;
+    cursor:pointer;
+    margin-bottom:10px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.button:hover {
+    background-color: #B47B7B;
+}
+html {
+    scroll-behavior: smooth;
+}
+footer {
+        background-color: #5A2D2C;
+        color: white;
+        padding: 15px 0;
+        text-align: center;
+    }
+
+    footer a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-size: 18px;
+        transition: color 0.3s ease;
+    }
+
+    footer a:hover {
+        color: #F1C40F;
+    }
+
+    footer .contact-info p {
+        margin: 5px 0;
+    }
+
+    footer .social-links {
+        margin-top: 10px;
+    }
+
+    footer .social-links i {
+        margin: 0 10px;
+        font-size: 30px;
+        cursor: pointer;
+        transition: color 0.3s ease;
+    }
+
+    footer .social-links i:hover {
+        color: #F1C40F;
+    }
+
+    footer .year {
+        margin-top: 10px;
+    }

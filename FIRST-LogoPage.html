@@ -1,0 +1,129 @@
+<html>
+<head>
+<title> Logo Page </title>
+<style>
+.logo {
+         width:500px;
+        height:500px;
+        display:block;
+        margin-left:auto;
+        margin-right:auto;
+        padding-top:80px;
+}
+body {
+    background-image:url("bg.png")
+}
+h1 {
+color:Maroon;
+     font-size: 45px;
+     text-align:center;
+     margin-top:0px;
+    margin-bottom:0px;
+    opacity:0;
+    animation: fadeInText 2s 1s forwards;
+}
+h2 {
+     color:Brown;
+     font-size:35px;
+     text-align:center;
+     font-family:times new roman;
+     opacity:0;
+     animation: fadeInText 2s 1.5s forwards;
+}
+@keyframes fadeInText {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+.button {
+    background-color:RosyBrown;
+    border:solid;
+    border-color:DarkRed;
+    padding: 25px;
+    text-align:center;
+    border-radius:10px;
+    display:inline-block;
+    font-size:25px;
+    margin-left:695px;
+    cursor:pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.button:hover{
+       transform: scale(1.1);
+       background-color: #B47B7B;
+}
+footer {
+        background-color: #5A2D2C;
+        color: white;
+        padding: 15px 0;
+        text-align: center;
+    }
+
+    footer a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-size: 18px;
+        transition: color 0.3s ease;
+    }
+
+    footer a:hover {
+        color: #F1C40F;
+    }
+
+    footer .contact-info p {
+        margin: 5px 0;
+    }
+
+    footer .social-links {
+        margin-top: 10px;
+    }
+
+    footer .social-links i {
+        margin: 0 10px;
+        font-size: 30px;
+        cursor: pointer;
+        transition: color 0.3s ease;
+    }
+
+    footer .social-links i:hover {
+        color: #F1C40F;
+    }
+
+    footer .year {
+        margin-top: 10px;
+    }
+</style>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+<img src="logo.png" alt="Website Logo" class="Logo">
+<h1> Welcome to TheCourseQuest!! </h1>
+<h2>Unlock the perfect electives for your future with our smart, interest-based course recommendations </h2>
+<button class="button" onclick="window.location.href='SECOND-HomePage.html';"> Get Started Now! </button>
+<br><br>
+<footer>
+    <div class="contact-info">
+        <p>Contact Us: support@thecoursequest.com</p>
+    </div>
+
+    <div class="footer-links">
+        <a href="#privacy-policy">Privacy Policy</a> 
+        <a href="#terms-of-service">Terms of Service</a> 
+        <a href="#faq">FAQ</a>
+    </div>
+
+    <div class="year">
+        <p>&copy; <span id="current-year"></span> TheCourseQuest.  All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+   $('footer').hide().fadeIn(1000);
+
+   $('h1').fadeIn(1500);
+   $('h2').fadeIn(2000);
+</script>
+
+</body>
+</html>
